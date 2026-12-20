@@ -1,3 +1,4 @@
+![CI](https://github.com/avistech100/Intrusion-detection-Futminna2026/actions/workflows/ci.yml/badge.svg)
 # BioAlert — Smart Human & Animal Intrusion Detection System
 
 **BioAlert** is a smart security system designed to tell the difference between a human, an animal, or other moving objects. When someone (or something) enters a restricted area, the system captures a photo, analyzes it using Artificial Intelligence, and instantly sends an alert to your phone via SMS and Telegram.
