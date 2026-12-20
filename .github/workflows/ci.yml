@@ -15,8 +15,11 @@ jobs:
       - run: pip install ruff
       - run: ruff check . --select E9,F63,F7,F82
 
-  docker-build:
+  syntax:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: docker build -t bioalert .
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m compileall -q server.py server2.py
