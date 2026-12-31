@@ -1,0 +1,15 @@
+# --- Wi-Fi Credentials (IoT / Local Router / Captive Portal) ---
+WIFI_SSID=MyHomeNetwork_5G
+WIFI_PASSWORD=SuperSecretWifiPass123!
+
+# --- Telegram Bot API ---
+TELEGRAM_BOT_TOKEN=7123456789:AAHdqTcvCH1vGWJxfSeofSAs0K5PALDsaw
+TELEGRAM_CHAT_ID=-1001987654321
+
+# --- SMS Option A: Physical SIM Module (SIM800L / GSM Modem) ---
+SIM_PHONE_NUMBER=+2348012345678
+
+# --- SMS Option B: Afrocare Telecom Bulk SMS API (afrocaretelecom.com.ng) ---
+AFROCARE_API_URL=https://afrocaretelecom.com.ng
+AFROCARE_API_TOKEN=afro_live_9a8b7c6d5e4f3g2h1i0j9k8l7m6n5o4p3q2r1s0t
+AFROCARE_SENDER_ID=MyBrand
